@@ -1,0 +1,8 @@
+{
+  "nombre": "Random Forest",
+  "accuracy": 0.5882,
+  "precision": 0.5614,
+  "recall": 0.5882,
+  "f1": 0.5715,
+  "cv_mean": 0.5835
+}
